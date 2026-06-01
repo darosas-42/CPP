@@ -6,7 +6,7 @@
 /*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/21 17:20:53 by dreix             #+#    #+#             */
-/*   Updated: 2026/05/21 17:52:05 by dreix            ###   ########.fr       */
+/*   Updated: 2026/05/21 18:47:15 by dreix            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,8 @@ int	main(void)
 	while (1)
 	{
 		std::getline(std::cin, input);
+		if (std::cin.eof())
+			break;
 		if (input == "ADD")
 			agenda.addContact();
 		else if (input == "SEARCH")

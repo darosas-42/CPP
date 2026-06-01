@@ -4,7 +4,7 @@ COMPILER = c++
 
 FLAGS = -Wall -Werror -Wextra -std=c++98
 
-SOURCE = main.cpp phonebook.cpp contact.cpp
+SOURCE = main.cpp PhoneBook.cpp Contact.cpp
 
 OBJ_DIR = obj
 OBJECTS = $(SOURCE:%.cpp=$(OBJ_DIR)/%.o)
