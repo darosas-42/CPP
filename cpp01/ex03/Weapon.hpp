@@ -6,7 +6,7 @@
 /*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/27 18:35:16 by dreix             #+#    #+#             */
-/*   Updated: 2026/05/28 14:25:43 by dreix            ###   ########.fr       */
+/*   Updated: 2026/06/02 15:14:21 by dreix            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ class Weapon {
 	Weapon(std::string	type);
 	~Weapon();
 	
-	const std::string&	getType();
+	const std::string&	getType() const;
 	void				setType(std::string newType);
 };
 

@@ -6,7 +6,7 @@
 /*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/27 18:12:51 by dreix             #+#    #+#             */
-/*   Updated: 2026/05/27 18:32:59 by dreix            ###   ########.fr       */
+/*   Updated: 2026/06/02 15:07:49 by dreix            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,4 +26,6 @@ int	main(void)
 	std::cout << brain << std::endl;
 	std::cout << *ptr << std::endl;
 	std::cout << ref << std::endl;
+	
+	return 0;
 }

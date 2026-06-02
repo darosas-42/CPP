@@ -6,7 +6,7 @@
 /*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/28 17:03:26 by dreix             #+#    #+#             */
-/*   Updated: 2026/06/01 12:22:25 by dreix            ###   ########.fr       */
+/*   Updated: 2026/06/02 15:17:26 by dreix            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,7 +53,7 @@ int	main(int argc, char **argv)
 			line.insert(pos, s2);
 			pos += s2.length();
 		}
-		outFile << line;
+		outFile << line << std::endl;
 	}
 	inFile.close();
 	outFile.close();

@@ -1,4 +1,4 @@
-NAME = Zombies02
+NAME = brain
 
 COMPILER = c++
 

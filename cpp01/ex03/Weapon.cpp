@@ -6,7 +6,7 @@
 /*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/27 18:35:14 by dreix             #+#    #+#             */
-/*   Updated: 2026/05/28 16:41:46 by dreix            ###   ########.fr       */
+/*   Updated: 2026/06/02 15:14:15 by dreix            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ Weapon::~Weapon()
 	
 }
 
-const std::string&	Weapon::getType()
+const std::string&	Weapon::getType() const
 {
 	return this->_type;
 }

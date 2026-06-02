@@ -1,4 +1,4 @@
-NAME = Zombies03
+NAME = humans
 
 COMPILER = c++
 
