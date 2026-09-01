@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   PhoneBook.cpp                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
+/*   By: darosas- <darosas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/21 14:17:15 by dreix             #+#    #+#             */
-/*   Updated: 2026/06/01 13:32:37 by dreix            ###   ########.fr       */
+/*   Updated: 2026/08/31 15:13:56 by darosas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,7 +41,7 @@ void	PhoneBook::searchContact() const
 	std::cout << std::setw(10) << "Index" << "|"
         	  << std::setw(10) << "First Name" << "|"
     		  << std::setw(10) << "Last Name" << "|"
-        	  << std::setw(10) << "Nickname" << std::endl;
+        	  << std::setw(10) << "Nickname" << "|" << std::endl;
 	i = 0;
 	while (i < this->_count)
 	{
@@ -64,4 +64,5 @@ void	PhoneBook::searchContact() const
 		return;
 	}
 	this->_contacts[i].displayOne();
+	std::cout << "Enter a command (ADD, SEARCH, EXIT): " << std::endl;
 }

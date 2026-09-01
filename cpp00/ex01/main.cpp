@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
+/*   By: darosas- <darosas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/21 17:20:53 by dreix             #+#    #+#             */
-/*   Updated: 2026/05/21 18:47:15 by dreix            ###   ########.fr       */
+/*   Updated: 2026/08/31 15:12:33 by darosas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ int	main(void)
 	PhoneBook	agenda;
 	std::string	input;
 	
-	std::cout << "Wellcome! Enter a command (ADD, SEARCH, EXIT): " << std::endl;
+	std::cout << "Welcome! Enter a command (ADD, SEARCH, EXIT): " << std::endl;
 	while (1)
 	{
 		std::getline(std::cin, input);
