@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
+/*   By: darosas- <darosas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/28 17:03:26 by dreix             #+#    #+#             */
-/*   Updated: 2026/06/02 15:17:26 by dreix            ###   ########.fr       */
+/*   Updated: 2026/09/01 16:59:38 by darosas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ int	main(int argc, char **argv)
 	std::ifstream inFile(filename.c_str());
 	if (!inFile.is_open())
 	{
-		std::cerr << "Error: the file cannot be opened." << std::endl;
+		std::cerr << "Error: the file cannot be opened or doesnt exist." << std::endl;
 		return 1;
 	}
 	std::string outFilename = filename + ".replace";

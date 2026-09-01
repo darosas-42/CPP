@@ -25,6 +25,7 @@ clean:
 	@rm -rf $(OBJ_DIR)
 
 fclean: clean
+	@rm -f *.replace
 	@rm -rf $(NAME)
 
 re: fclean all

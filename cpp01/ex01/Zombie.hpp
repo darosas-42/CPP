@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Zombie.hpp                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
+/*   By: darosas- <darosas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/27 17:10:36 by dreix             #+#    #+#             */
-/*   Updated: 2026/06/02 15:06:20 by dreix            ###   ########.fr       */
+/*   Updated: 2026/09/01 16:17:15 by darosas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,6 @@ class Zombie {
 
 	public:
 	Zombie();
-	Zombie(std::string name);
 	~Zombie();
 
 	void	announce(void);

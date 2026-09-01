@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   zombieHorde.cpp                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
+/*   By: darosas- <darosas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/27 17:10:34 by dreix             #+#    #+#             */
-/*   Updated: 2026/06/02 15:05:03 by dreix            ###   ########.fr       */
+/*   Updated: 2026/09/01 16:21:19 by darosas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 Zombie*	zombieHorde(int N, std::string name)
 {
-	if (N <= 0)
+	if (N <= 0 || name.empty())
 		return NULL;
 	
 	Zombie*	horde = new Zombie[N];
