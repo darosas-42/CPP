@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ClapTrap.cpp                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
+/*   By: darosas- <darosas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/23 14:20:40 by dreix             #+#    #+#             */
-/*   Updated: 2026/06/24 16:50:27 by dreix            ###   ########.fr       */
+/*   Updated: 2026/09/03 17:20:18 by darosas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -71,10 +71,15 @@ void	ClapTrap::beRepaired(unsigned int amount)
 		return;
 	}
 	if ((this->_hp + amount) > 10)
+	{
 		this->_hp = 10;
+		std::cout << "ClapTrap '" << this->_name << "' is repairing himself, healing " << amount << " HP! He is fully repaired now and has " << this->_hp << " HP total." << std::endl;
+	}
 	else
+	{
 		this->_hp += amount;
-	std::cout << "ClapTrap '" << this->_name << "' is repairing himself, healing " << amount << " HP! He has now " << this->_hp << " HP total." << std::endl;
+		std::cout << "ClapTrap '" << this->_name << "' is repairing himself, healing " << amount << " HP! He has now " << this->_hp << " HP total." << std::endl;
+	}
 	this->_energy--;
 }
 

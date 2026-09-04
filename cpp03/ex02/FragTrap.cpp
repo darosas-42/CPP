@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   FragTrap.cpp                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
+/*   By: darosas- <darosas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/26 14:38:00 by dreix             #+#    #+#             */
-/*   Updated: 2026/06/26 14:45:40 by dreix            ###   ########.fr       */
+/*   Updated: 2026/09/03 17:49:13 by darosas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,10 +77,15 @@ void	FragTrap::beRepaired(unsigned int amount)
 		return;
 	}
 	if ((this->_hp + amount) > 100)
+	{
 		this->_hp = 100;
+		std::cout << "FragTrap '" << this->_name << "' is repairing himself, healing " << amount << " HP! He is fully repaired now and has " << this->_hp << " HP total." << std::endl;
+	}
 	else
+	{
 		this->_hp += amount;
-	std::cout << "FragTrap '" << this->_name << "' is repairing himself, healing " << amount << " HP! He has now " << this->_hp << " HP total." << std::endl;
+		std::cout << "FragTrap '" << this->_name << "' is repairing himself, healing " << amount << " HP! He has now " << this->_hp << " HP total." << std::endl;
+	}
 	this->_energy--;
 }
 

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Cat.cpp                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
+/*   By: darosas- <darosas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/01 17:57:23 by dreix             #+#    #+#             */
-/*   Updated: 2026/07/01 22:33:34 by dreix            ###   ########.fr       */
+/*   Updated: 2026/09/04 20:02:41 by darosas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,4 +49,9 @@ Cat::~Cat()
 void	Cat::makeSound(void) const
 {
 	std::cout << "Meow Meow!" << std::endl;
+}
+
+Brain*	Cat::getBrain(void) const
+{
+	return this->_brain;
 }

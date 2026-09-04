@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Brain.cpp                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
+/*   By: darosas- <darosas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/01 19:27:45 by dreix             #+#    #+#             */
-/*   Updated: 2026/07/01 22:44:34 by dreix            ###   ########.fr       */
+/*   Updated: 2026/09/04 20:32:53 by darosas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,9 @@
 
 Brain::Brain()
 {
+	for (int i = 0; i < 100; i++) {
+		this->ideas[i] = "";
+	}
 	std::cout << "Brain created." << std::endl;
 }
 
@@ -38,4 +41,20 @@ Brain& Brain::operator=(const Brain& other)
 Brain::~Brain()
 {
 	std::cout << "Brain destroyed." << std::endl;
+}
+
+void	Brain::setIdea(int i, std::string const & str)
+{
+	if (i >= 0 && i < 100)
+		this->ideas[i] = str;
+	else
+		std::cout << "Índice fuera de rango (0-99)" << std::endl;
+}
+
+std::string	Brain::getIdea(int i)
+{
+	if (i >= 0 && i < 100)
+		return this->ideas[i];
+	else
+		return "Índice fuera de rango (0-99)";
 }

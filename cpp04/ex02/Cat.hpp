@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Cat.hpp                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
+/*   By: darosas- <darosas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/01 17:57:19 by dreix             #+#    #+#             */
-/*   Updated: 2026/07/01 22:32:39 by dreix            ###   ########.fr       */
+/*   Updated: 2026/09/04 20:20:03 by darosas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,9 +23,10 @@ class Cat : public Animal {
 		Cat();
 		Cat(const Cat& other);
 		Cat& operator=(const Cat& other);
-		virtual ~Cat();
+		~Cat();
 
-		virtual void makeSound(void) const;
+		void	makeSound(void) const;
+		Brain*	getBrain() const;
 };
 
 #endif

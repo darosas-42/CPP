@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Dog.cpp                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
+/*   By: darosas- <darosas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/01 18:07:51 by dreix             #+#    #+#             */
-/*   Updated: 2026/07/01 22:32:04 by dreix            ###   ########.fr       */
+/*   Updated: 2026/09/04 20:20:07 by darosas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,4 +49,9 @@ Dog::~Dog()
 void	Dog::makeSound(void) const
 {
 	std::cout << "Woof Woof!" << std::endl;
+}
+
+Brain*	Dog::getBrain(void) const
+{
+	return this->_brain;
 }

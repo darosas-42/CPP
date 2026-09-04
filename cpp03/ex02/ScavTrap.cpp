@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ScavTrap.cpp                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
+/*   By: darosas- <darosas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/24 17:03:20 by dreix             #+#    #+#             */
-/*   Updated: 2026/06/25 18:09:54 by dreix            ###   ########.fr       */
+/*   Updated: 2026/09/03 17:48:06 by darosas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,10 +77,15 @@ void	ScavTrap::beRepaired(unsigned int amount)
 		return;
 	}
 	if ((this->_hp + amount) > 100)
+	{
 		this->_hp = 100;
+		std::cout << "ScavTrap '" << this->_name << "' is repairing himself, healing " << amount << " HP! He is fully repaired now and has " << this->_hp << " HP total." << std::endl;
+	}
 	else
+	{
 		this->_hp += amount;
-	std::cout << "ScavTrap '" << this->_name << "' is repairing himself, healing " << amount << " HP! He has now " << this->_hp << " HP total." << std::endl;
+		std::cout << "ScavTrap '" << this->_name << "' is repairing himself, healing " << amount << " HP! He has now " << this->_hp << " HP total." << std::endl;
+	}
 	this->_energy--;
 }
 

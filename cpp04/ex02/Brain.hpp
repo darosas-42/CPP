@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Brain.hpp                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
+/*   By: darosas- <darosas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/01 19:26:45 by dreix             #+#    #+#             */
-/*   Updated: 2026/07/01 19:37:36 by dreix            ###   ########.fr       */
+/*   Updated: 2026/09/04 20:25:20 by darosas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,6 +23,9 @@ class Brain {
 		Brain(const Brain& other);
 		Brain& operator=(const Brain& other);
 		~Brain();
+
+	void		setIdea(int i, std::string const & str);
+	std::string	getIdea(int i);
 };
 
 #endif

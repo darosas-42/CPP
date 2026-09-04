@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   WrongCat.hpp                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dreix <darosas-@student.42malaga.com>      +#+  +:+       +#+        */
+/*   By: darosas- <darosas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/01 18:56:51 by dreix             #+#    #+#             */
-/*   Updated: 2026/07/01 19:39:01 by dreix            ###   ########.fr       */
+/*   Updated: 2026/09/04 15:50:37 by darosas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,9 +19,9 @@ class WrongCat : public WrongAnimal {
 		WrongCat();
 		WrongCat(const WrongCat& other);
 		WrongCat& operator=(const WrongCat& other);
-		virtual ~WrongCat();
+		~WrongCat();
 
-		virtual void makeSound(void) const;
+		void makeSound(void) const;
 };
 
 #endif
