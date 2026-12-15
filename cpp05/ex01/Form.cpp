@@ -9,7 +9,7 @@ void	Form::checkGrade(int grade) const
 		throw GradeTooLowException();
 }
 
-Form::Form(void): _name("DefaultForm"), _signed(false), _signGrade(_minGrade), _execGrade(_minGrade)
+Form::Form(): _name("DefaultForm"), _signed(false), _signGrade(_minGrade), _execGrade(_minGrade)
 {
 }
 
@@ -37,26 +37,26 @@ Form&	Form::operator=(const Form& other)
 	return (*this);
 }
 
-Form::~Form(void)
+Form::~Form()
 {
 }
 
-const std::string&	Form::getName(void) const
+const std::string&	Form::getName() const
 {
 	return (this->_name);
 }
 
-bool	Form::getSigned(void) const
+bool	Form::getSigned() const
 {
 	return (this->_signed);
 }
 
-int	Form::getSignGrade(void) const
+int	Form::getSignGrade() const
 {
 	return (this->_signGrade);
 }
 
-int	Form::getExecGrade(void) const
+int	Form::getExecGrade() const
 {
 	return (this->_execGrade);
 }
@@ -68,12 +68,12 @@ void	Form::beSigned(const Bureaucrat& bureaucrat)
 	this->_signed = true;
 }
 
-const char*	Form::GradeTooHighException::what(void) const throw()
+const char*	Form::GradeTooHighException::what() const throw()
 {
 	return ("Form grade is too high");
 }
 
-const char*	Form::GradeTooLowException::what(void) const throw()
+const char*	Form::GradeTooLowException::what() const throw()
 {
 	return ("Form grade is too low");
 }

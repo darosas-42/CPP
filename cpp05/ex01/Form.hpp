@@ -9,42 +9,42 @@ class Bureaucrat;
 
 class Form
 {
-private:
-	const std::string	_name;
-	bool				_signed;
-	const int			_signGrade;
-	const int			_execGrade;
+	private:
+		const std::string	_name;
+		bool				_signed;
+		const int			_signGrade;
+		const int			_execGrade;
 
-	static const int	_maxGrade = 1;
-	static const int	_minGrade = 150;
+		static const int	_maxGrade = 1;
+		static const int	_minGrade = 150;
 
-	void				checkGrade(int grade) const;
+		void				checkGrade(int grade) const;
 
-public:
-	Form(void);
-	Form(const std::string& name, int signGrade, int execGrade);
-	Form(const Form& other);
-	Form&				operator=(const Form& other);
-	~Form(void);
-
-	const std::string&	getName(void) const;
-	bool				getSigned(void) const;
-	int					getSignGrade(void) const;
-	int					getExecGrade(void) const;
-
-	void				beSigned(const Bureaucrat& bureaucrat);
-
-	class GradeTooHighException : public std::exception
-	{
 	public:
-		virtual const char*	what(void) const throw();
-	};
+		Form();
+		Form(const std::string& name, int signGrade, int execGrade);
+		Form(const Form& other);
+		Form&				operator=(const Form& other);
+		~Form();
 
-	class GradeTooLowException : public std::exception
-	{
-	public:
-		virtual const char*	what(void) const throw();
-	};
+		const std::string&	getName() const;
+		bool				getSigned() const;
+		int					getSignGrade() const;
+		int					getExecGrade() const;
+
+		void				beSigned(const Bureaucrat& bureaucrat);
+
+		class GradeTooHighException : public std::exception
+		{
+		public:
+			virtual const char*	what() const throw();
+		};
+
+		class GradeTooLowException : public std::exception
+		{
+		public:
+			virtual const char*	what() const throw();
+		};
 };
 
 std::ostream&			operator<<(std::ostream& out, const Form& form);

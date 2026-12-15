@@ -9,40 +9,40 @@ class Form;
 
 class Bureaucrat
 {
-private:
-	const std::string	_name;
-	int					_grade;
+	private:
+		const std::string	_name;
+		int					_grade;
 
-	static const int	_maxGrade = 1;
-	static const int	_minGrade = 150;
+		static const int	_maxGrade = 1;
+		static const int	_minGrade = 150;
 
-	void				checkGrade(int grade) const;
+		void				checkGrade(int grade) const;
 
-public:
-	Bureaucrat(void);
-	Bureaucrat(const std::string& name, int grade);
-	Bureaucrat(const Bureaucrat& other);
-	Bureaucrat&			operator=(const Bureaucrat& other);
-	~Bureaucrat(void);
-
-	const std::string&	getName(void) const;
-	int					getGrade(void) const;
-
-	void				incrementGrade(void);
-	void				decrementGrade(void);
-	void				signForm(Form& form) const;
-
-	class GradeTooHighException : public std::exception
-	{
 	public:
-		virtual const char*	what(void) const throw();
-	};
+		Bureaucrat(void);
+		Bureaucrat(const std::string& name, int grade);
+		Bureaucrat(const Bureaucrat& other);
+		Bureaucrat&			operator=(const Bureaucrat& other);
+		~Bureaucrat(void);
 
-	class GradeTooLowException : public std::exception
-	{
-	public:
-		virtual const char*	what(void) const throw();
-	};
+		const std::string&	getName(void) const;
+		int					getGrade(void) const;
+
+		void				incrementGrade(void);
+		void				decrementGrade(void);
+		void				signForm(Form& form) const;
+
+		class GradeTooHighException : public std::exception
+		{
+		public:
+			virtual const char*	what(void) const throw();
+		};
+
+		class GradeTooLowException : public std::exception
+		{
+		public:
+			virtual const char*	what(void) const throw();
+		};
 };
 
 std::ostream&			operator<<(std::ostream& out, const Bureaucrat& bureaucrat);
